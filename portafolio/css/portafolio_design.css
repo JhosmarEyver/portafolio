@@ -1,0 +1,356 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #111;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+main {
+  width: 70%;
+}
+
+/* HEADER*/
+.name {
+  font-family: "Times New Roman", Times, serif;
+  color: #fff;
+  font-style: italic;
+  font-size: 1.5rem;
+}
+header {
+  background-color: #313131;
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+ul > li {
+  list-style: none;
+  display: inline-block;
+}
+.nav_item {
+  color: #fff;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+  margin: 0rem 1.5rem 0rem 0rem;
+}
+/* END HEADER*/
+
+/* ABOUT ME */
+.section_about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.perfil {
+  width: 12rem;
+  margin: auto;
+  margin-top: 5rem;
+}
+.perfil > img {
+  width: 100%;
+  border-radius: 50%;
+  height: 12rem;
+  transition: transform 0.3s ease;
+  object-fit: cover;
+}
+.about_title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: 3rem;
+  line-height: 3rem;
+  color: #fff;
+  margin-top: 1.5rem;
+}
+.about_span {
+  background: linear-gradient(
+    90deg,
+    rgb(241, 151, 15),
+    #cb28e1,
+    rgb(109, 50, 148)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.about_text {
+  color: #ddd;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+  margin: 1.5rem 0rem;
+}
+.about_button_download,
+.about_button_contact {
+  width: 7rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 15px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 2px solid #fff;
+}
+.about_button_contact {
+  background-color: #fff;
+  margin-right: 0.3rem;
+}
+.about_button_download {
+  background-color: transparent;
+  color: #fff;
+  margin-left: 0.3rem;
+}
+/* END ABOUT ME */
+
+/* EXPERIENCE */
+.section_tecnology {
+  text-align: center;
+}
+.tecnology_title {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ddd;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin: 4rem 0rem 2.5rem 0rem;
+}
+.container_tecnology {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 5rem;
+}
+.tecnology_box > img {
+  width: 3rem;
+  transition: transform 0.3s ease;
+}
+/* END EXPERIENCE */
+
+/* PROJECTS */
+.section_project {
+  text-align: center;
+}
+.container_project {
+  display: flex;
+  width: 100%;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.project_title {
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 2px;
+  font-weight: 900;
+  font-size: 2rem;
+  background: linear-gradient(to bottom, #fc0, #f70);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2rem;
+}
+.project_img > img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 15px 15px 0px 0px;
+}
+.project_box {
+  background-color: #444;
+  max-width: 17rem;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+.project_description {
+  width: 100%;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin: 0.5rem 0rem 0rem 0.5rem;
+  padding-bottom: 0.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.project_description > a {
+  font-size: 0.6rem;
+  margin-left: 0.5rem;
+  text-decoration: none;
+  color: #ddd;
+}
+.project_description > h3 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 800;
+  margin-left: 0.5rem;
+}
+/* END PROJECTS */
+
+/* EXPERIENCE */
+
+.empresa_img > img {
+  width: 30px;
+}
+
+.experience_title {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 900;
+  font-size: 2rem;
+  background: linear-gradient(to bottom, #0cf, #07f);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 3rem 0rem 1.5rem 0rem;
+}
+.experience_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+.empresa_title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.7rem;
+}
+.empresa_img {
+  width: 60%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.empresa_img > h3 {
+  font-size: medium;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 0.5rem;
+}
+.empresa_date > p {
+  color: #ddd;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+  margin-right: 4.5rem;
+}
+.job_box > p {
+  color: #ddd;
+  font-size: small;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: justify;
+}
+.job_box {
+  margin-left: 4.7rem;
+}
+/* END EXPERIENCE */
+
+/* FOOTER */
+footer {
+  width: 100%;
+  background-color: #313131;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.link_redes > img {
+  width: 1.5rem;
+  transition: transform 0.3s ease;
+}
+.container_footer {
+  width: 55%;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-right: 1rem;
+}
+.contacto {
+  margin-top: 4rem;
+  margin-bottom: 1.5rem;
+}
+.contacto_text {
+  color: #ddd;
+  font-size: small;
+  font-weight: 100;
+}
+.contacto_title {
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+.contacto_correo {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.3rem;
+}
+.contacto_correo > a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #ccc;
+  font-size: smaller;
+}
+.contacto_correo > img {
+  width: 1.5rem;
+}
+.contacto_redes {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+/* END FOOTER */
+
+/* ANIMACIONES,TRANSICIONES O HOVERS */
+.nav_item:hover {
+  color: #07f;
+  padding: 5px 10px;
+  background-color: #eee;
+  border: 2px solid #111;
+  border-radius: 10px;
+}
+.about_button_contact:hover {
+  cursor: pointer;
+  border: 2px solid #fff;
+  background-color: #000;
+  color: #fff;
+}
+.about_button_download:hover {
+  cursor: pointer;
+  border: 2px solid #000;
+  background-color: #fff;
+  color: #000;
+}
+.tecnology_box > img:hover {
+  transform: scale(1.5);
+}
+.project_box:hover {
+  transform: scale(1.1);
+}
+.perfil > img:hover {
+  transform: scale(1.2);
+}
+.link_redes > img:hover {
+  transform: scale(1.2);
+}
+.link_box:hover {
+  color: #07f;
+}
